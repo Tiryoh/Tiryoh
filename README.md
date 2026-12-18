@@ -21,6 +21,7 @@ ROS/Robotics enthusiast | Open Source Developer
 - [claude-session-manager](https://github.com/Tiryoh/claude-session-manager) - Track and restore Claude Code and Codex CLI sessions
 - [commit-provenance](https://github.com/Tiryoh/commit-provenance) - Rules and a validation hook for AI-assisted commit trailers
 - [hermes-agent-light-builder](https://github.com/Tiryoh/hermes-agent-light-builder) - Unofficial Hermes Agent Light builds for macOS and Linux
+- [hermes-session-files](https://github.com/Tiryoh/hermes-session-files) - Save generated files referenced in Hermes Agent replies to session directories
 
 ### ⚙️ GitHub Actions
 - [gha-jobid-action](https://github.com/Tiryoh/gha-jobid-action) - Get workflow Job URL and ID
